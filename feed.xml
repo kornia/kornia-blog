@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Kornia Blog (Moved)</title>
+<link>https://www.kornia.org/blog/</link>
+<description>The Kornia blog has moved to https://www.kornia.org/blog/ — subscribe to https://www.kornia.org/blog/feed.xml</description>
+<language>en</language>
+<atom:link href="https://www.kornia.org/blog/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Kornia Blog has moved to www.kornia.org/blog/</title>
+<link>https://www.kornia.org/blog/</link>
+<guid isPermaLink="true">https://www.kornia.org/blog/</guid>
+<description>The Kornia blog now lives at https://www.kornia.org/blog/. Please update your RSS reader to https://www.kornia.org/blog/feed.xml.</description>
+</item>
+</channel>
+</rss>
